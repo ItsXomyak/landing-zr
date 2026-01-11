@@ -1,0 +1,15 @@
+@import 'sections/variables.css';
+@import 'sections/base.css';
+@import 'sections/header.css';
+@import 'sections/hero.css';
+@import 'sections/concept.css';
+@import 'sections/consultation.css';
+@import 'sections/events.css';
+@import 'sections/products.css';
+@import 'sections/videos.css';
+@import 'sections/about.css';
+@import 'sections/certificates.css';
+@import 'sections/achievements.css';
+@import 'sections/cta.css';
+@import 'sections/footer.css';
+@import 'sections/responsive.css';

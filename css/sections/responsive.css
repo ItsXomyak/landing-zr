@@ -1,0 +1,154 @@
+@media (max-width: 1024px) {
+	.container {
+		width: calc(100% - 60px);
+	}
+
+	.hero__title {
+		font-size: 48px;
+	}
+
+	.blocks {
+		flex-direction: column;
+	}
+
+	.block-l {
+		width: 100%;
+		height: auto;
+		min-height: 400px;
+	}
+
+	.block-r {
+		width: 100%;
+		height: 400px;
+	}
+
+	.concept__title {
+		font-size: 64px;
+	}
+
+	.consultation__content {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.consultation__info {
+		max-width: 100%;
+		text-align: center;
+	}
+
+	.consultation__form-wrapper {
+		width: 100%;
+	}
+
+	.certificates__wrapper {
+		flex-direction: column;
+		gap: 40px;
+		margin-left: 0;
+	}
+
+	.certificates__main-image {
+		width: 100%;
+		margin-left: 0;
+		height: 400px;
+	}
+
+	.achievements__card {
+		flex-direction: column;
+		gap: 40px;
+		padding: 30px;
+	}
+
+	.achievements__stats {
+		width: 100%;
+		justify-content: space-between;
+	}
+
+	.achievements__divider {
+		width: 100%;
+		height: 1px;
+		margin: 0;
+	}
+
+	.product-item {
+		flex-direction: column;
+		height: auto;
+	}
+
+	.product-item__image {
+		height: 250px;
+		flex: none;
+	}
+
+	.events__grid,
+	.videos__list,
+	.certificates__gallery {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (max-width: 768px) {
+	.container {
+		padding: 0 16px;
+	}
+
+	.header > .container {
+		padding: 0 16px;
+	}
+
+	.menu {
+		display: none;
+	}
+
+	.hero__title {
+		font-size: 36px;
+		margin-top: 40px;
+	}
+
+	.concept__title,
+	.events__title,
+	.products__title,
+	.videos__title,
+	.about__title,
+	.certificates__title,
+	.achievements__title {
+		font-size: 40px;
+	}
+
+	.concept__grid {
+		grid-template-columns: 1fr;
+	}
+
+	.events__grid,
+	.videos__list,
+	.certificates__gallery {
+		grid-template-columns: 1fr;
+	}
+
+	.about__content {
+		flex-direction: column;
+	}
+
+	.about__image-card {
+		min-height: 300px;
+	}
+
+	.achievements__stats {
+		flex-direction: column;
+		gap: 30px;
+	}
+
+	.footer__top {
+		flex-direction: column;
+		gap: 40px;
+		align-items: center;
+		text-align: center;
+	}
+
+	.footer__contacts {
+		align-items: center;
+	}
+
+	.form__row {
+		flex-direction: column;
+	}
+}

@@ -1,0 +1,16 @@
+:root {
+	--black: rgba(32, 33, 35, 1);
+	--accent-black: rgba(41, 41, 41, 1);
+	--white-25: rgba(232, 232, 232, 1);
+	--white-50: rgba(244, 244, 244, 1);
+	--white-100: rgba(255, 255, 255, 1);
+	--white: rgba(255, 255, 255, 1);
+	--gray: rgba(131, 129, 129, 1);
+	--green: #0f9f7a;
+	--btn-text: #1d1d1d;
+	--black-text: rgba(33, 33, 33, 1);
+	--card-dark: #292929;
+	--card-green: #0f9f7a;
+	--card-gray: #808080;
+	--bg-light: #ebebeb;
+}

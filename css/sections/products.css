@@ -1,0 +1,138 @@
+:root {
+	/* Точные цвета с макета */
+	--green-bg: #0f9f7a;
+	--dark-bg: #292929;
+	--dark-text: #1d1d1d;
+	--white-text: #ffffff;
+}
+
+.products {
+	padding: 100px 0;
+	background-color: #202123; /* Общий фон секции */
+}
+
+.products__title {
+	font-size: 80px;
+	font-weight: 600;
+	text-align: center;
+	color: var(--white-text);
+	margin-bottom: 24px;
+}
+
+.products__desc {
+	font-size: 20px;
+	text-align: center;
+	color: var(--white-text);
+	max-width: 800px;
+	margin: 0 auto 80px auto;
+	line-height: 1.5;
+	opacity: 0.9;
+}
+
+.products__list {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+}
+
+/* --- Карточка товара --- */
+.product-item {
+	display: flex;
+	gap: 24px;
+	height: 400px; /* Фиксированная высота */
+}
+
+.product-item__image {
+	flex: 1; /* Ровно 50% ширины */
+	background-color: #808080;
+	border-radius: 24px;
+}
+
+.product-item__content {
+	flex: 1; /* Ровно 50% ширины */
+	border-radius: 24px;
+	padding: 40px; /* Внутренние отступы */
+
+	display: flex;
+	justify-content: space-between; /* Текст сверху, кнопка снизу */
+	box-sizing: border-box;
+}
+
+.product-item-right {
+	width: 50%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.product-item__name {
+	font-size: 40px;
+	font-weight: 600;
+	margin: 0 0 20px 0;
+	line-height: 1.1;
+}
+
+.product-item__text {
+	font-size: 16px;
+	line-height: 1.4;
+	margin-bottom: 24px;
+	/* УБРАЛИ max-width, чтобы текст заполнял всю ширину блока */
+	width: 100%;
+	opacity: 0.9;
+}
+
+/* Блок с ценами */
+.product-item__prices {
+	font-size: 20px;
+	line-height: 1.5;
+}
+
+.product-item__prices span {
+	opacity: 0.6;
+}
+
+/* Делаем цифры жирнее (если обернете их в <b> или span в HTML) */
+.product-item__prices div {
+	font-weight: 400; /* Обычный вес для текста "мин" */
+}
+
+/* Кнопка */
+.product-item__btn {
+	width: 100%;
+	height: 56px;
+	border-radius: 100px;
+	border: none;
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: opacity 0.2s;
+	margin-top: auto; /* На всякий случай толкаем кнопку вниз */
+}
+
+.product-item__btn:hover {
+	opacity: 0.9;
+}
+
+/* --- ТЕМЫ (ЦВЕТА) --- */
+
+/* Зеленая тема (как 1 и 3 карточки) */
+.theme-green .product-item__content {
+	background-color: var(--green-bg);
+	color: var(--dark-text); /* Темный текст */
+}
+
+.theme-green .product-item__btn {
+	background-color: var(--dark-bg); /* Темная кнопка */
+	color: var(--white-text); /* Белый текст на кнопке */
+}
+
+/* Темная тема (как 2 карточка) */
+.theme-dark .product-item__content {
+	background-color: var(--dark-bg);
+	color: var(--white-text); /* Белый текст */
+}
+
+.theme-dark .product-item__btn {
+	background-color: var(--green-bg); /* Зеленая кнопка */
+	color: var(--dark-text); /* Темный текст на кнопке */
+}
